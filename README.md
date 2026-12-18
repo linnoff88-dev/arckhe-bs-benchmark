@@ -1,4 +1,4 @@
-[![arckhe-bs-benchmark — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bs-benchmark/viewer/index.html)
+[![arckhe-bs-benchmark — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bs-benchmark/guia/)
 
 <h1>
   <img src="docs/images/bsbench.png" alt="Logo do BullshitBench" width="64" />
